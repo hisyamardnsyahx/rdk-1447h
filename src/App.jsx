@@ -1,50 +1,50 @@
 // src/App.jsx
+import React, { useState, useEffect } from 'react';
 import Header from './components/layout/Header';
 import Footer from './components/layout/Footer';
+import Home from './pages/Home';
+import SplashScreen from './components/common/SplashScreen'; // Pindahkan import ke sini
 
 function App() {
+  const [showSplash, setShowSplash] = useState(true);
+  const [animateContent, setAnimateContent] = useState(false);
+
+  useEffect(() => {
+    const splashTimer = setTimeout(() => {
+      setShowSplash(false);
+      const contentTimer = setTimeout(() => {
+        setAnimateContent(true);
+      }, 500);
+    }, 3000);
+    return () => clearTimeout(splashTimer);
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#F5F5F5] font-montserrat flex flex-col relative">
       
-      {/* Background Pattern (Opsional: Kalau mau efek gelombang kayak di gambar) */}
-      <div className="absolute inset-0 z-0 opacity-5 pointer-events-none" 
-           style={{ backgroundImage: 'url("https://www.transparenttextures.com/patterns/cubes.png")' }}>
+      {/* 1. SPLASH SCREEN (Z-50: Paling Atas) */}
+      <SplashScreen isVisible={showSplash} />
+
+      {/* 2. HEADER (FIXED + Z-40) */}
+      {/* TAMBAHKAN: fixed, top-0, w-full, z-40 */}
+      {/* Z-40 supaya di atas konten Home, tapi di bawah Splash Screen (z-50) */}
+      <div className={`fixed top-0 left-0 w-full z-40 transition-all duration-1000 ease-out 
+          ${animateContent ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-10'}`}>
+        <Header />
       </div>
 
-      <Header />
-
-      <main className="flex-grow z-10">
-        
-        {/* HERO SECTION / KOTAK HITAM KOSONG */}
-        {/* Sesuai gambar image_678a4a.png, ada kotak besar di bawah navbar */}
-        <div className="pt-32 pb-10 px-4 max-w-7xl mx-auto">
-          
-          {/* Ini Kotak Hitam Besar di Gambar Referensi */}
-          <div className="bg-gray-900 rounded-3xl w-full h-[400px] md:h-[500px] shadow-2xl flex items-center justify-center relative overflow-hidden group">
-             
-             {/* Placeholder Gambar/Video */}
-             <div className="text-center">
-               <h2 className="text-white font-playfair text-3xl mb-2">Video Teaser / Highlight</h2>
-               <p className="text-gray-400">Letakkan konten video atau slider gambar di sini</p>
-             </div>
-
-             {/* Efek Hover Keren */}
-             <div className="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-all duration-500"></div>
-          </div>
-
-        </div>
-
-        
-        
-        <div className="h-20"></div> 
+      {/* 3. MAIN CONTENT */}
+      <main className="flex-grow mt-20">
+        <Home startAnimation={animateContent} />
       </main>
 
-      {/* Footer Merah (Sesuai gambar referensi baru, footernya merah kan?) */}
-      {/* Kalau mau footer merah, kita harus edit component Footer sedikit, atau biarkan hitam dulu */}
-      <Footer />
+      {/* 4. FOOTER */}
+      <div className={`transition-all duration-1000 ease-out ${animateContent ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+        <Footer />
+      </div>
 
     </div>
   )
 }
 
-export default App
+export default App;
