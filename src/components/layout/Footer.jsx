@@ -12,8 +12,13 @@ const Footer = () => {
           {/* 1. DIV KIRI: Identitas & Kontak */}
           <div className="lg:w-5/12 space-y-6">
             
-            {/* Logo Utama RDK */}
-            <img src="/Property 1=Logo RDK Horizontal.png" alt="RDK Logo" className="h-16 w-auto mb-4" />
+            <div className="flex flex-wrap gap-10 items-center opacity-90 grayscale hover:grayscale-0 transition-all duration-500">
+              {/* Ganti src dengan logo partner yang sesuai */}
+              <img src="/vite.svg" alt="RDK" className="h-20 w-auto" />
+              <img src="/logo-ugm-footer.svg" alt="UGM" className="h-20 w-auto" />
+              <img src="/logo-js-footer.svg" alt="JS" className="h-20 w-auto" />
+              <img src="/logo-maskam-footer.svg" alt="Maskam" className="h-20 w-auto" />
+            </div>
 
             {/* Nama Penyelenggara */}
             <div className="space-y-1">
@@ -87,13 +92,13 @@ const Footer = () => {
             </div>
 
             {/* Macam-macam Logo Partner (Di Bawah Menu) */}
-            <div className="flex flex-wrap gap-10 items-center opacity-90 grayscale hover:grayscale-0 transition-all duration-500">
-              {/* Ganti src dengan logo partner yang sesuai */}
+            {/* <div className="flex flex-wrap gap-10 items-center opacity-90 grayscale hover:grayscale-0 transition-all duration-500">
+              
               <img src="/vite.svg" alt="RDK" className="h-20 w-auto" />
               <img src="/logo-ugm-footer.svg" alt="UGM" className="h-20 w-auto" />
               <img src="/logo-js-footer.svg" alt="JS" className="h-20 w-auto" />
               <img src="/logo-maskam-footer.svg" alt="Maskam" className="h-20 w-auto" />
-            </div>
+            </div> */}
 
           </div>
         </div>
