@@ -32,7 +32,7 @@ const Artikel = ({ startAnimation }) => {
           window.scrollTo({ top: 500, behavior: 'smooth' });
       }
 
-    } catch (err) {
+    } catch {
       setError("Gagal memuat artikel. Pastikan server nyala!");
       setLoading(false);
     }
@@ -40,7 +40,8 @@ const Artikel = ({ startAnimation }) => {
 
   // 1. Fetch Data Awal (Halaman 1)
   useEffect(() => {
-    fetchArticles(1);
+    const t = setTimeout(() => fetchArticles(1), 0);
+    return () => clearTimeout(t);
   }, []);
 
   // Handler Tombol Next/Prev
