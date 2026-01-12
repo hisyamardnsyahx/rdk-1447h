@@ -3,22 +3,28 @@ import { Clock } from 'lucide-react';
 import useCountdown from '../../hooks/useCountdown'; 
 
 // ✅ IMPORT BACKGROUND
-import InfinityBg from '../../assets/images/infinity-rdk.png'; 
+import InfinityBg from '../../assets/images/infinity-rdk.png';
+const imgVector = "https://www.figma.com/api/mcp/asset/7f24ff5b-c40f-438a-9d8f-a8d72b71ddd0";
 
 const HeroSection = () => {
   const { hours, minutes, seconds } = useCountdown();
 
   return (
     <section className="relative w-full min-h-screen flex items-center overflow-hidden pt-24 pb-12 lg:py-0">
-      
+
       {/* === BACKGROUND LAYER === */}
-      <img 
-        src={InfinityBg} 
+      <img
+        src={InfinityBg}
         alt="Infinity Pattern"
         className="absolute inset-0 w-full h-full object-cover z-0"
         style={{ opacity: 1 }}
       />
-      
+
+      {/* === VECTOR OVERLAY === */}
+      <div className="absolute inset-[-20%_-7.89%_-21.08%_-7.89%] z-[5] pointer-events-none">
+        <img alt="" className="block max-w-none size-full object-cover" src={imgVector} />
+      </div>
+
       {/* === CONTAINER UTAMA === */}
       <div className="container mx-auto max-w-7xl px-6 lg:px-12 relative z-10 w-full">
         
