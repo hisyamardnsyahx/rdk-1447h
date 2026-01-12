@@ -4,7 +4,6 @@ import useCountdown from '../../hooks/useCountdown';
 
 // ✅ IMPORT BACKGROUND
 import InfinityBg from '../../assets/images/infinity-rdk.png';
-const imgVector = "https://www.figma.com/api/mcp/asset/7f24ff5b-c40f-438a-9d8f-a8d72b71ddd0";
 
 const HeroSection = () => {
   const { hours, minutes, seconds } = useCountdown();
@@ -20,10 +19,6 @@ const HeroSection = () => {
         style={{ opacity: 1 }}
       />
 
-      {/* === VECTOR OVERLAY === */}
-      <div className="absolute inset-[-20%_-7.89%_-21.08%_-7.89%] z-[5] pointer-events-none">
-        <img alt="" className="block max-w-none size-full object-cover" src={imgVector} />
-      </div>
 
       {/* === CONTAINER UTAMA === */}
       <div className="container mx-auto max-w-7xl px-6 lg:px-12 relative z-10 w-full">
