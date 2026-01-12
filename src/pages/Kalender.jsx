@@ -7,9 +7,23 @@ import PrayerSchedule from '../components/calendar/PrayerSchedule';
 import SajianHariIni from '../components/calendar/SajianHariIni';
 import AgendaKajian from '../components/calendar/AgendaKajian';
 
-const Kalender = ({ startAnimation }) => {
-  return (
-    <div className="relative min-h-screen flex flex-col items-center overflow-hidden bg-gray-50 p-4 pt-28 pb-20">
+  const Kalender = ({ startAnimation }) => {
+    return (
+      <div className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gray-50 p-4 pt-28 pb-20">
+
+        {/* Banner Desktop */}
+        <img
+          src="/banner.png"
+          alt="Decoration"
+          className="absolute -top-72 hidden md:block left-0 w-full h-auto translate-y-[2px] object-cover pointer-events-none nyoba-bayangan"
+        />
+
+        {/* Banner Mobile */}
+        <img
+          src="/banner1.png"
+          alt="Decoration"
+          className="absolute -top-2 md:hidden left-0 w-full h-[80vh] -translate-y-20 object-fill pointer-events-none nyoba-bayangan"
+        />
 
       <div
         className="absolute inset-0 z-0"
