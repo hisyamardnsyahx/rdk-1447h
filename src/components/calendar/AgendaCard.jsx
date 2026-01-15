@@ -1,10 +1,10 @@
 import React from 'react';
 
-// Icons (Tetap sama)
-const iconTime = "https://www.figma.com/api/mcp/asset/e805de7d-f78a-48e3-944e-d0b2b4b41482";
-const iconSpeaker = "https://www.figma.com/api/mcp/asset/f51ce22f-0570-447c-93e4-a3bf6440b522";
-const iconLocation = "https://www.figma.com/api/mcp/asset/a5390af7-85b4-41fe-846f-7b9db639e92e";
-const iconArrow = "https://www.figma.com/api/mcp/asset/ff82eed2-d980-4eb0-b20b-95cd4be9fc06";
+// Local assets
+import iconTime from '../../assets/figma/icon-time.svg';
+import iconSpeaker from '../../assets/figma/icon-speaker.svg';
+import iconLocation from '../../assets/figma/icon-location.svg';
+import iconArrow from '../../assets/figma/icon-arrow.svg';
 
 const AgendaCard = ({
   day,

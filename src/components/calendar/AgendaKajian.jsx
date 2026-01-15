@@ -1,7 +1,11 @@
 import React from 'react';
 import AgendaCard from './AgendaCard';
 
-const imgIcon = "https://www.figma.com/api/mcp/asset/26f3dd9b-2308-4f3a-9db1-b8b3251d306c";
+// Local assets
+import imgIcon from '../../assets/figma/icon-kajian.svg';
+import speaker1 from '../../assets/figma/speaker-1.png';
+import speaker2 from '../../assets/figma/speaker-2.png';
+import speaker3 from '../../assets/figma/speaker-3.png';
 
 // Data items from Figma
 const agendaItems = [
@@ -13,7 +17,7 @@ const agendaItems = [
     speaker: "Ustadz Ahmad Fadhil",
     location: "Masjid Kampus",
     category: "Samudra",
-    image: "https://www.figma.com/api/mcp/asset/25c7c189-8b46-4407-a58b-56d60c215024"
+    image: speaker1
   },
   {
     id: 2,
@@ -23,7 +27,7 @@ const agendaItems = [
     speaker: "Ustadz Budi Santoso",
     location: "Aula Gedung Pusat UGM",
     category: "Kajian",
-    image: "https://www.figma.com/api/mcp/asset/e31e967b-dded-41a4-a2c7-d9eabcdee325"
+    image: speaker2
   },
   {
     id: 3,
@@ -33,7 +37,7 @@ const agendaItems = [
     speaker: "Ustadz Fahmi Abdullah",
     location: "Masjid Kampus",
     category: "RPL",
-    image: "https://www.figma.com/api/mcp/asset/9e1e42bc-44ba-4c56-b339-351b93eff947"
+    image: speaker3
   }
 ];
 

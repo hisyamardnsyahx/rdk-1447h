@@ -1,9 +1,10 @@
 import React from 'react';
 
-const imgImageKurmaSmoothies = "https://www.figma.com/api/mcp/asset/e1d2b503-f29d-48f6-ab41-1e53be8e5519";
-const imgImageNasiUdukSpesial = "https://www.figma.com/api/mcp/asset/dac6ee34-5f03-4cc5-987e-eac7f3eae209";
-const imgImageEsCendol = "https://www.figma.com/api/mcp/asset/1231ae80-5ee2-42fa-be02-5b9865b41715";
-const imgIcon = "https://www.figma.com/api/mcp/asset/a612ba1d-c8b3-48cf-95e4-57f3d454c3a3";
+// Local assets
+import imgImageKurmaSmoothies from '../../assets/figma/kurma-smoothies.png';
+import imgImageNasiUdukSpesial from '../../assets/figma/nasi-uduk-spesial.png';
+import imgImageEsCendol from '../../assets/figma/es-cendol.png';
+import imgIcon from '../../assets/figma/icon-sajian.svg';
 
 const MenuItem = ({ title, description, image, iconEmoji, borderColor, gradientFrom }) => (
   <div className={`bg-gradient-to-r ${gradientFrom} border ${borderColor} border-solid h-[106px] relative rounded-[16px] shrink-0 w-full transition-all duration-300 hover:shadow-md hover:scale-[1.01]`}>
