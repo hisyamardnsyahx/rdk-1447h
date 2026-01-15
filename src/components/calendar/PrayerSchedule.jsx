@@ -1,11 +1,12 @@
 import React from 'react';
 
-const imgIcon = "https://www.figma.com/api/mcp/asset/8ed3543e-10a0-44e1-a908-df4f66758362";
-const imgIcon1 = "https://www.figma.com/api/mcp/asset/ef5f1bd8-6bb4-446a-845c-0549372075b2";
-const imgIcon2 = "https://www.figma.com/api/mcp/asset/d58006a4-23a3-4452-bb11-59df5a2c9f38";
-const imgIcon3 = "https://www.figma.com/api/mcp/asset/c1a5a0e3-49c1-4f58-8f7f-6befc5f7eb6d";
-const imgIcon4 = "https://www.figma.com/api/mcp/asset/c9cd612a-bf8d-438b-bb6d-01c98307a484";
-const imgIcon5 = "https://www.figma.com/api/mcp/asset/e0b6c737-ac1e-42ac-838e-726c5222e1ac";
+// Local assets
+import imgIcon from '../../assets/figma/icon-prayer.svg';
+import imgIcon1 from '../../assets/figma/icon-subuh.svg';
+import imgIcon2 from '../../assets/figma/icon-dzuhur.svg';
+import imgIcon3 from '../../assets/figma/icon-ashar.svg';
+import imgIcon4 from '../../assets/figma/icon-maghrib.svg';
+import imgIcon5 from '../../assets/figma/icon-isya.svg';
 
 const PrayerCard = ({ title, icon, time, gradientFrom, gradientTo, iconBg, emoji }) => {
   return (

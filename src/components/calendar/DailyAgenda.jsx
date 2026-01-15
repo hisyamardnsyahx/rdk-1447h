@@ -1,13 +1,14 @@
 import React from 'react';
 
-const imgImageRamadhan = "https://www.figma.com/api/mcp/asset/812ab55e-0244-4337-a06a-6c9610a91790";
-const imgImageSahur = "https://www.figma.com/api/mcp/asset/d99af832-de6a-4cf3-86fa-8e04460da957";
-const imgImageBukaPuasa = "https://www.figma.com/api/mcp/asset/fddad15e-95a4-4eba-9ac5-8f55d320381b";
-const imgContainer = "https://www.figma.com/api/mcp/asset/b2cb0719-3001-4f09-9974-7736e9c557ac";
-const imgIcon = "https://www.figma.com/api/mcp/asset/cb4d45b6-a601-4b03-8f35-ad01779d086e";
-const imgIcon1 = "https://www.figma.com/api/mcp/asset/500556ca-344f-47d6-90d3-103907732a31";
-const imgIcon2 = "https://www.figma.com/api/mcp/asset/69b14cfd-039a-4720-a3ee-fa8a73d52a7e";
-const imgIcon3 = "https://www.figma.com/api/mcp/asset/d35a5058-7921-4b17-ad51-ce1cdb60d881";
+// Local assets
+import imgImageRamadhan from '../../assets/figma/image-ramadhan.png';
+import imgImageSahur from '../../assets/figma/image-sahur.png';
+import imgImageBukaPuasa from '../../assets/figma/image-buka-puasa.png';
+import imgContainer from '../../assets/figma/container.png';
+import imgIcon from '../../assets/figma/icon-daily-agenda.svg';
+import imgIcon1 from '../../assets/figma/icon-daily-1.svg';
+import imgIcon2 from '../../assets/figma/icon-daily-2.svg';
+import imgIcon3 from '../../assets/figma/icon-daily-3.svg';
 
 const DailyAgenda = () => {
   return (
