@@ -8,10 +8,13 @@ import imgIcon3 from '../../assets/figma/icon-ashar.svg';
 import imgIcon4 from '../../assets/figma/icon-maghrib.svg';
 import imgIcon5 from '../../assets/figma/icon-isya.svg';
 
-const PrayerCard = ({ title, icon, time, gradientFrom, gradientTo, iconBg, emoji }) => {
+const PrayerCard = ({ title, icon, time, gradientFrom, gradientTo, emoji }) => {
   return (
     <div className="relative w-full h-[268px] shrink-0">
-      <div className={`absolute inset-0 bg-gradient-to-b from-[${gradientFrom}] to-[${gradientTo}] rounded-[24px] blur-xl opacity-0 hover:opacity-20 transition-opacity duration-300`} />
+      <div
+        className="absolute inset-0 rounded-[24px] blur-xl opacity-0 hover:opacity-20 transition-opacity duration-300"
+        style={{ backgroundImage: `linear-gradient(to bottom, ${gradientFrom}, ${gradientTo})` }}
+      />
       <div className="absolute inset-0 bg-white border-2 border-[rgba(183,0,14,0.1)] rounded-[24px] shadow-lg overflow-hidden flex flex-col hover:border-[#b7000e] transition-colors duration-300">
 
         {/* Header with Icon */}

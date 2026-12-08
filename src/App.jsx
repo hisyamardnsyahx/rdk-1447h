@@ -14,16 +14,12 @@ import Kuis from './pages/Kuis';
 import Menu from './pages/Menu';
 
 function App() {
-  const [showSplash, setShowSplash] = useState(true);
-  const [animateContent, setAnimateContent] = useState(false);
-  
   // 1. AMBIL ALAMAT URL SEKARANG
   const path = window.location.pathname;
+  const [showSplash, setShowSplash] = useState(path === '/');
+  const [animateContent, setAnimateContent] = useState(false);
 
   useEffect(() => {
-    // Reset animasi biar mulus
-    setAnimateContent(false);
-
     // LOGIKA SPLASH SCREEN:
     // Kita cuma mau Splash Screen muncul lama di HOME ('/')
     // Kalau di halaman lain, percepat aja biar gak ganggu user
@@ -36,11 +32,11 @@ function App() {
         return () => clearTimeout(contentTimer);
       }, 3000);
       return () => clearTimeout(splashTimer);
-    } else {
-      // Di halaman lain, langsung hilangkan splash screen
-      setShowSplash(false);
-      setTimeout(() => setAnimateContent(true), 100);
     }
+
+    // Di halaman lain, langsung tampilkan konten tanpa splash screen
+    const contentTimer = setTimeout(() => setAnimateContent(true), 100);
+    return () => clearTimeout(contentTimer);
   }, [path]); // Efek dijalankan ulang kalau URL berubah (walaupun di mode reload ini otomatis)
 
   // 2. FUNGSI UNTUK MILIH HALAMAN
