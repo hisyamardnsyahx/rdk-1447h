@@ -7,7 +7,7 @@ import PrayerSchedule from '../components/calendar/PrayerSchedule';
 import SajianHariIni from '../components/calendar/SajianHariIni';
 import AgendaKajian from '../components/calendar/AgendaKajian';
 
-  const Kalender = ({ startAnimation }) => {
+  const Kalender = () => {
     return (
       <div className="relative min-h-screen flex items-center justify-center bg-gray-50 p-4 pt-28 pb-20">
               <div 
