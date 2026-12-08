@@ -3,22 +3,23 @@ import { Clock } from 'lucide-react';
 import useCountdown from '../../hooks/useCountdown'; 
 
 // ✅ IMPORT BACKGROUND
-import InfinityBg from '../../assets/images/infinity-rdk.png'; 
+import InfinityBg from '../../assets/images/infinity-rdk.png';
 
 const HeroSection = () => {
   const { hours, minutes, seconds } = useCountdown();
 
   return (
     <section className="relative w-full min-h-screen flex items-center overflow-hidden pt-24 pb-12 lg:py-0">
-      
+
       {/* === BACKGROUND LAYER === */}
-      <img 
-        src={InfinityBg} 
+      <img
+        src={InfinityBg}
         alt="Infinity Pattern"
         className="absolute inset-0 w-full h-full object-cover z-0"
         style={{ opacity: 1 }}
       />
-      
+
+
       {/* === CONTAINER UTAMA === */}
       <div className="container mx-auto max-w-7xl px-6 lg:px-12 relative z-10 w-full">
         
