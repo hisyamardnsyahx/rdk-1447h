@@ -2,6 +2,10 @@
 
 Official web application for **Ramadhan di Kampus (RDK) UGM 1447 H**, providing event schedules, prayer times, daily menus (Sahur & Takjil), articles, and community information.
 
+## Tampilan UI
+
+![Tampilan halaman utama RDK UGM 1447 H](docs/screenshots/homepage.png)
+
 ## Features
 
 - **Beranda (`/`)**: Animated splash screen, hero section, and RDK countdown.
